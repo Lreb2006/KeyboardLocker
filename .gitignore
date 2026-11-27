@@ -1,0 +1,8 @@
+# Build output & local user config
+KeyboardLocker.exe
+config.ini
+*.pdb
+*.user
+.vs/
+bin/
+obj/
